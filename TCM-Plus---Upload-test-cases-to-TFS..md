@@ -4,15 +4,13 @@ Test Case Migrator Plus tool allows test related artifacts, present in Excel and
 
 No changes to the license, Microsoft public license.
 
-1. ## Are you looking for a tool to upload all the test cases to TFS 2017, 2018, 2019 and Azure DEVOps? 
-2. ## Is Test case Migration tool downloaded from Codeplex (or codeplex archives) is not working? 
+### 1. Are you looking for a tool to upload all the test cases to TFS 2017, 2018, 2019 and Azure DEVOps? 
+### 2. Is Test case Migration tool downloaded from Codeplex (or codeplex archives) is not working? 
 **_Do not worry, here you go latest, tested and working binaries are here [TCM Plus](https://github.com/premboyapati/Test-Case-Migrator-Plus/tree/master/Binaries) to rescue you._**
 
 ### Prerequisites: _.Net framework 4.6.1 or VS 2017 or more._
 
 # Story behind bringing this code from Codeplex to GitHub:
-***
-
 QA team in my company always uses Test case migrator tool to import test cases from Excel. There was no issue of using TCM import tool when my company using TFS 2010/2012.
 
 TCM import tool suddenly "stopped" when my company recently moved to TFS 2017 and then moved Azure Devops. QA team was trying to resolve the issue themselves, talking to people in differen Microsoft/other forums. They spent months but no luck. And also they were waiting for Microosft release new version which works with TFS 2017+
