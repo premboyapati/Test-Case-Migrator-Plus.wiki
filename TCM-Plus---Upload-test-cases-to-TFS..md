@@ -6,10 +6,11 @@ Test Case Migrator Plus tool allows test related artifacts, present in Excel and
 2. Is Test case Migration tool downloaded from Codeplex (or codeplex archives) is not working?
 
 **_Do not worry, here you go latest, tested and working binaries are here [TCM Plus](https://github.com/premboyapati/Test-Case-Migrator-Plus/tree/master/Binaries) to rescue you._**
-
 ***
 
-### Prerequisites: _.Net framework 4.6.1 or VS 2017 or more._
+### Prerequisites:
+ * .Net framework 4.6.1 or VS 2017 or more.
+***
 
 # Story behind bringing this code from Codeplex to GitHub:
 QA team in my company always uses Test case migrator tool to import test cases from Excel. There was no issue of using TCM import tool when my company using TFS 2010/2012.
