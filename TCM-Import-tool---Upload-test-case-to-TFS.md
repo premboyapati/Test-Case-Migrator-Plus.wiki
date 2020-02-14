@@ -9,7 +9,9 @@ Test Case Migrator Plus tool allows test related artifacts, present in Excel and
 ***
 
 ### Prerequisites:
- * .Net framework 4.6.1 or VS 2017 or more.
+ * .Net framework 4.6.1 or 
+ * VS 2017 or 
+ * VS 2019.
 ***
 
 # Story behind bringing this code from Codeplex to GitHub:
