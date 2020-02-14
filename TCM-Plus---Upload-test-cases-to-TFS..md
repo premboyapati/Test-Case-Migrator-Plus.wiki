@@ -1,12 +1,9 @@
 _No changes to the license, Microsoft public license._
 
-**Test Case Migrator Plus tool allows test related artifacts, present in Excel and MHT/Word formats, to be imported into Team Foundation Server. It works with both _Visual studio 2017, Visual studio 2019; and TFS 2017, TFS 2018 and Azure DevOps Server 2019.1 & 2019.1_**
-
-
+Test Case Migrator Plus tool allows test related artifacts, present in Excel and MHT/Word formats, to be imported into Team Foundation Server. It works with both _Visual studio 2017, Visual studio 2019; and TFS 2017, TFS 2018 and Azure DevOps Server 2019.1 & 2019.1_
 
 1. Are you looking for a tool to upload all the test cases to TFS 2017, 2018, 2019 and Azure DEVOps? 
 2. Is Test case Migration tool downloaded from Codeplex (or codeplex archives) is not working?
-
 **_Do not worry, here you go latest, tested and working binaries are here [TCM Plus](https://github.com/premboyapati/Test-Case-Migrator-Plus/tree/master/Binaries) to rescue you._**
 
 ### Prerequisites: _.Net framework 4.6.1 or VS 2017 or more._
